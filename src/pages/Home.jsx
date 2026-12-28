@@ -12,7 +12,6 @@ export default function Home() {
     <>
       <Seo
         path="/"
-        description="IDMS provides debt counselling, credit card settlement and loan services in Dubai and the UAE. Confidential, transparent and with no upfront service fees. Book a free consultation."
         jsonLd={faqJsonLd(faqs.items)}
       />
       <Hero />
